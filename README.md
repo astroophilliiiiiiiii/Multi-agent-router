@@ -244,6 +244,15 @@ curl https://multi-agent-router-phi.vercel.app/v1/models \
   -H "Authorization: Bearer omni-your-key-here"
 ```
 
+Voice to text (needs an OpenAI key saved in Settings; OpenAI bills it, and it is not counted in OmniRouter usage totals):
+
+```bash
+curl https://multi-agent-router-phi.vercel.app/v1/audio/transcriptions \
+  -H "Authorization: Bearer $OMNIROUTER_KEY" \
+  -F file=@note.m4a \
+  -F model=whisper-1
+```
+
 ### With the OpenAI Python SDK
 
 ```python
